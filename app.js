@@ -10,8 +10,8 @@ const CATEGORY_COLORS = {
 };
 
 // 2) Supabase initialization
-const supabaseUrl    = 'https://sgvcogsjbwyfdvepalzf.supabase.co';
-const supabaseKey    = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNndmNvZ3NqYnd5ZmR2ZXBhbHpmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MzkzODQxNjgsImV4cCI6MjA1NDk2MDE2OH0.24hgp5RB6lwt8GRDGTy7MmbujkBv4FLstA-z5SOuqNo';
+const supabaseUrl    = 'https://vqtqrtaxzewjodahyadu.supabase.co';
+const supabaseKey    = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZxdHFydGF4emV3am9kYWh5YWR1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTU2MjIwNjMsImV4cCI6MjA3MTE5ODA2M30.Wm-83EgLMm0ftNSP5QEFbk4KlsAsCdbhljFzjfTiJMc';
 const mySupabaseClient = supabase.createClient(supabaseUrl, supabaseKey);
 
 
